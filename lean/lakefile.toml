@@ -1,0 +1,11 @@
+name = "erdos_692_part_ii"
+version = "0.1.0"
+defaultTargets = ["Erdos692PartII"]
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+rev = "v4.27.0"
+
+[[lean_lib]]
+name = "Erdos692PartII"

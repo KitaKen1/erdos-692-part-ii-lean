@@ -1,0 +1,11 @@
+name = "erdos_692_part_ii_lean4web"
+version = "0.1.0"
+defaultTargets = ["Erdos692PartIILean4Web"]
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+rev = "v4.34.0-rc1"
+
+[[lean_lib]]
+name = "Erdos692PartIILean4Web"
